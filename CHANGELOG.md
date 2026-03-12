@@ -1,18 +1,14 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
-
-## [Unreleased]
+## Unreleased — May 2026
 
 ### Added
-- Initial project setup
-- Core functionality implementation
-- Database schema and migrations
-- CI/CD pipeline configuration
+- Transform engine: pure op library with pipeline composition
+- Column profiling with type inference and outlier counts
+- Vitest tests for the engine
+- README rewritten as a plain professional reference
 
-### Changed
-- README documentation updates
-- Dependency version updates
+## 2026-07-22
 
-### Fixed
-- Minor bug fixes and improvements
+### Added
+- Initial release: upload, profile, clean, transform, export panels
