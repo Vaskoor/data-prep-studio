@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-20
+
+- fix: number cast strips thousands separators
+
 ## 2026-02-20
 
 - feat: numeric stats and outlier counts
