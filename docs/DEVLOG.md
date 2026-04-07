@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-07
+
+- fix: profiler treats empty strings as missing
+
 ## 2026-03-29
 
 - fix: duplicate keys isolate columns
