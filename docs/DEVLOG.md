@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-16
+
+- feat: fillNA op accepts empty-string targets
+
 ## 2026-04-07
 
 - fix: profiler treats empty strings as missing
