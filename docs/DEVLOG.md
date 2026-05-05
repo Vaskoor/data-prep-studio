@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-05
+
+- docs: README test instructions
+
 ## 2026-04-16
 
 - feat: fillNA op accepts empty-string targets
